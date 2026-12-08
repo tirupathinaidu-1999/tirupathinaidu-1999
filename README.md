@@ -1,23 +1,13 @@
-# Hi, I'm Gullapalli Tirupathinaidu
+# Hi, I’m Tirupathinaidu 👋
 
-I'm a Java Full Stack Developer based in Hyderabad, India. I build REST APIs with Java and Spring Boot and connect them to React dashboards and web applications.
+I’m a Java full stack developer based in Hyderabad. Most of my work is on the backend, where I use Java, Spring Boot, and PostgreSQL. I also use React to build the screens people use every day.
 
-## What I work on
+I’ve worked on digital wallets, payment gateways, and identity verification. On the payments side, that’s meant connecting APIs and building features that help teams track settlements, check transactions, and handle refunds.
 
-- Backend development with Java 17, Spring Boot, Spring Security, and JPA
-- API integrations for payment gateways, wallets, and identity verification
-- JWT and OTP authentication, request validation, and API error handling
-- PostgreSQL and high-volume batch processing
+One problem I worked on was getting large batches of verification records to finish faster. I also worked on making it easy to see how many records went through, which ones failed, and why.
 
-## Selected experience
+Outside work, I’m planning a personal project called **FlowCraft** using Spring Boot and React.
 
-- **Payments and wallets** — Worked on payment gateway integrations, wallet APIs, and portal features for settlements, reports, and refunds.
-- **Verification and batch processing** — Worked on identity verification workflows and performance improvements for bulk processing.
-- **FlowCraft** — An independent portfolio project in planning for Spring Boot and React.
+## Let’s get in touch
 
-## Open to work
-
-- **Full-time** — Java Backend and Java Full Stack Developer roles in Hyderabad or Bengaluru.
-- **Freelance** — Spring Boot REST APIs, third-party integrations, PostgreSQL-backed features, and React dashboards.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/tirupathinaidu-gullapalli-033b6b3a1/)
+I’m looking for a Java backend or full stack role in Hyderabad or Bengaluru. I’m also open to freelance work. If you need help building an API, integrating a payment gateway, or putting together a React dashboard, [send me a message on LinkedIn](https://www.linkedin.com/in/tirupathinaidu-gullapalli-033b6b3a1/).
