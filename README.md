@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Gullapalli Tirupathinaidu
 
-<!--
-**tirupathinaidu-1999/tirupathinaidu-1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Java Full Stack Developer based in Hyderabad, India. I build REST APIs with Java and Spring Boot and connect them to React dashboards and web applications.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Backend development with Java 17, Spring Boot, Spring Security, and JPA
+- API integrations for payment gateways, wallets, and identity verification
+- JWT and OTP authentication, request validation, and API error handling
+- PostgreSQL and high-volume batch processing
+
+## Selected experience
+
+- **Payments and wallets** — Worked on payment gateway integrations, wallet APIs, and portal features for settlements, reports, and refunds.
+- **Verification and batch processing** — Worked on identity verification workflows and performance improvements for bulk processing.
+- **FlowCraft** — An independent portfolio project in planning for Spring Boot and React.
+
+## Open to work
+
+- **Full-time** — Java Backend and Java Full Stack Developer roles in Hyderabad or Bengaluru.
+- **Freelance** — Spring Boot REST APIs, third-party integrations, PostgreSQL-backed features, and React dashboards.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/tirupathinaidu-gullapalli-033b6b3a1/)
